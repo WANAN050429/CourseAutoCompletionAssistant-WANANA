@@ -1,0 +1,37 @@
+#### cxsecret ####
+-- #0 @6299766 --
+=async e=>{let r=Array.from(e.head.querySelectorAll("style")).find(e=>e.textContent?.includes("font-cxsecret"));if(r){let i=r.textContent?.match(/base64,([\w\W]+?)'/)?.[1];for(var n=Typr.parse(function(e){for(var r=window.atob(e),n=new Uint8Array(r.length),o=0;o<r.length;++o)n[o]=r.charCodeAt(o);return n}(i))[0],o={},a=19968;a<40870;a++){let e=Typr.U.codeToGlyph(n,a);if(!e)continue;let r=Typr.U.glyphToPath(n,e),i=md5(JSON.stringify(r)).slice(24);o[a]=p.table[i]}e.querySelectorAll(".font-cxsecret").forEach(e=>{e.innerHTML=e.innerHTML.replace(/./g,e=>{let r=e.charCodeAt(0);return o[r]?String.fromCharCode(o[r]):e}),e.classList.remove("font-cxsecret")})}},T=0,Q=(e,r=160)=>String(e||"").slice(0,r),y=(e,r,n={})=>{try{let o={type:"brush_cx",href:window.location.href,questionType:e.questionType||"",questionIndex:`${e.index}`,iframeIndex:`${e.iframeIndex}`,questionId:e.questionId||"",iframeUrl:e.iframeUrl||"",reason:r,option:Q(e.option),...n};Promise.resolve((0,i.sendToBackground)({messageType:
+-- #1 @6300158 --
+ypr.U.glyphToPath(n,e),i=md5(JSON.stringify(r)).slice(24);o[a]=p.table[i]}e.querySelectorAll(".font-cxsecret").forEach(e=>{e.innerHTML=e.innerHTML.replace(/./g,e=>{let r=e.charCodeAt(0);return o[r]?String.fromCharCode(o[r]):e}),e.classList.remove("font-cxsecret")})}},T=0,Q=(e,r=160)=>String(e||"").slice(0,r),y=(e,r,n={})=>{try{let o={type:"brush_cx",href:window.location.href,questionType:e.questionType||"",questionIndex:`${e.index}`,iframeIndex:`${e.iframeIndex}`,questionId:e.questionId||"",iframeUrl:e.iframeUrl||"",reason:r,option:Q(e.option),...n};Promise.resolve((0,i.sendToBackground)({messageType:a.CommonMsgEventType.ReportLog,data:{name:"BRUSH_CX_EXCISE_FILL_FAILED",...o}})).catch(()=>void 0)}catch(e){}},x=e=>{let r=E(e.iframeIndex);if(!r)return y(e,"content_document_not_found"),null;let n=r.getElementById("ZyBottom");if(!n)return y(e,"zy_bottom_not_found"),null;let o=n.getElementsByClassName("singleQuesId")[e.index];return o||(y(e,"question_not_found",{questionCount:`${n.getEleme
+-- #2 @6300311 --
+e(/./g,e=>{let r=e.charCodeAt(0);return o[r]?String.fromCharCode(o[r]):e}),e.classList.remove("font-cxsecret")})}},T=0,Q=(e,r=160)=>String(e||"").slice(0,r),y=(e,r,n={})=>{try{let o={type:"brush_cx",href:window.location.href,questionType:e.questionType||"",questionIndex:`${e.index}`,iframeIndex:`${e.iframeIndex}`,questionId:e.questionId||"",iframeUrl:e.iframeUrl||"",reason:r,option:Q(e.option),...n};Promise.resolve((0,i.sendToBackground)({messageType:a.CommonMsgEventType.ReportLog,data:{name:"BRUSH_CX_EXCISE_FILL_FAILED",...o}})).catch(()=>void 0)}catch(e){}},x=e=>{let r=E(e.iframeIndex);if(!r)return y(e,"content_document_not_found"),null;let n=r.getElementById("ZyBottom");if(!n)return y(e,"zy_bottom_not_found"),null;let o=n.getElementsByClassName("singleQuesId")[e.index];return o||(y(e,"question_not_found",{questionCount:`${n.getElementsByClassName("singleQuesId")?.length||0}`}),null)},E=e=>{try{return window.document.getElementById("iframe").contentDocument?.getElementsByTagName("ifr
+#### hasFont ####
+-- #0 @6297707 --
+pportType",()=>h),o.export(n,"getQuestionType",()=>m),o.export(n,"getAnswerType",()=>g),o.export(n,"hasFont",()=>b),o.export(n,"handleSingleAnswer",()=>w),o.export(n,"handleMultipleAnswer",()=>S),o.export(n,"handleJudgementAnswer",()=>C),o.export(n,"handleCompletetionAnswer",()=>L),o.export(n,"isMathFormula",()=>k),o.export(n,"uploadParams",()=>O),o.export(n,"handleShortAnswer",()=>I),o.export(n,"handleLineAnswer",()=>M),o.export(n,"handleUnSupportAnswer",()=>P),o.export(n,"handleTmpSave",()=>D),o.export(n,"handleSubmitAll",()=>H),o.export(n,"handleSaveAllExcise",()=>R),o.export(n,"handleUploadAllQuestion",()=>V);var a=e("@common/types/msg-types"),i=e("@utils/chrome"),s=e("@utils/storage"),l=e("@utils/util"),c=e("html2canvas"),u=o.interopDefault(c),d=e("@components/BrushCourse/dom"),p=e(".
+-- #1 @6921775 --
+#frame_content",n);if(r.aborted)throw Error("work_frame_aborted");if(a?.contentDocument&&await (0,s.hasFont)(a.contentDocument),r.aborted)throw Error("work_font_aborted");let i=await (0,u.waitForIframeChildElement)(a,".testTit_status",n);if(r.aborted)throw Error("work_status_aborted");let l=a.contentDocument?.getElementById("ZyBottom"),c=l?.getElementsByClassName("singleQuesId")?.length||0;return B.ceYanName.value=a.contentDocument?.querySelector(".ceyan_name h3")?.innerText||"",{task:o.task,iframe:o.iframe,frameContent:a,index:o.index,status:m(i),questionCount:c,ceYanName:B.ceYanName.value,chapterName:B.chapterName.value||"",courseName:B.courseName.value||"",courseId:B.courseId.value||""}},b=async(e,r,n)=>{let o=await (0,u.waitForIframeChildElement)(e.frameContent,"#ZyBottom",3e4);if(n.ab
+#### Typr ####
+-- #0 @944670 --
+rentHref:location.href},{});let e=document.createElement("script");e.src=chrome.runtime.getURL("lib/TyprMd5.js"),e.type="text/javascript",e.async=!0,document.head.appendChild(e)}})}},{"@common/types/msg-types":"DqRFE",vue:"exhC9","@utils/chrome":"cDzj8","@utils/storage":"9fRwA","~utils/site":"184Kp","~utils/aegis":"eihQX","~/components/BrushCourse/utils/warningMsg":"9B3C9","@utils/oldcx":"2NaN2","@parcel/transformer-js/src/esmodule-helpers.js":"cHUbl"}],"9B3C9":[function(e,r,n){var o=e("@parcel/
+-- #1 @6299848 --
+t?.includes("font-cxsecret"));if(r){let i=r.textContent?.match(/base64,([\w\W]+?)'/)?.[1];for(var n=Typr.parse(function(e){for(var r=window.atob(e),n=new Uint8Array(r.length),o=0;o<r.length;++o)n[o]=r.charCodeAt(o);return n}(i))[0],o={},a=19968;a<40870;a++){let e=Typr.U.codeToGlyph(n,a);if(!e)continue;let r=Typr.U.glyphToPath(n,e),i=md5(JSON.stringify(r)).slice(24);o[a]=p.table[i]}e.querySelectorAll(".font-cxsecret").forEach(e=>{e.innerHTML=e.innerHTML.replace(/./g,e=>{let r=e.charCodeAt(0);retu
+-- #2 @6300012 --
+(r.length),o=0;o<r.length;++o)n[o]=r.charCodeAt(o);return n}(i))[0],o={},a=19968;a<40870;a++){let e=Typr.U.codeToGlyph(n,a);if(!e)continue;let r=Typr.U.glyphToPath(n,e),i=md5(JSON.stringify(r)).slice(24);o[a]=p.table[i]}e.querySelectorAll(".font-cxsecret").forEach(e=>{e.innerHTML=e.innerHTML.replace(/./g,e=>{let r=e.charCodeAt(0);return o[r]?String.fromCharCode(o[r]):e}),e.classList.remove("font-cxsecret")})}},T=0,Q=(e,r=160)=>String(e||"").slice(0,r),y=(e,r,n={})=>{try{let o={type:"brush_cx",hr
+#### TyprMd5 头部 800 字 ####
+// ==UserScript==
+// @name         TyprMd5
+// @namespace    wyn665817@163.com
+// @version      1.0
+// @description  Typr.js,Typr.U.js,md5.js
+// @author       photopea & blueimp
+// @homepageURL  https://cdn.jsdelivr.net/combine/gh/photopea/Typr.js@15aa12ffa6cf39e8788562ea4af65b42317375fb/src/Typr.min.js,gh/photopea/Typr.js@f4fcdeb8014edc75ab7296bd85ac9cde8cb30489/src/Typr.U.min.js,npm/blueimp-md5@2.19.0/js/md5.min.js
+// ==/UserScript==
+
+/**
+ * Combined by jsDelivr.
+ * Original files:
+ * - /gh/photopea/Typr.js@15aa12ffa6cf39e8788562ea4af65b42317375fb/src/Typr.min.js
+ * - /gh/photopea/Typr.js@f4fcdeb8014edc75ab7296bd85ac9cde8cb30489/src/Typr.U.min.js
+ * - /npm/blueimp-md5@2.19.0/js/md5.min.js
+ *
+ * Do NOT use SRI with dynamically generated files! More information: https://www.

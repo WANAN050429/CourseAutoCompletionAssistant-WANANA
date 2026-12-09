@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <title>学习通刷课助手 · 设置</title>
+  <link rel="stylesheet" href="options.css">
+</head>
+<body data-theme="light">
+  <header class="hero">
+    <div class="head-inner">
+      <div>
+        <h1>学习通刷课助手</h1>
+        <p class="sub">X1.0 · 作者 婉安安 · 改动自动保存 · API Key 仅存本机</p>
+      </div>
+      <button id="theme-toggle" class="theme-btn" title="切换 浅色 / 暗夜">🌙 暗夜模式</button>
+    </div>
+  </header>
+
+  <div class="layout">
+    <aside class="nav">
+      <a data-target="sec-bank" class="active">📚 题库</a>
+      <a data-target="sec-ai">🤖 AI 答题</a>
+      <a data-target="sec-behavior">🎛 答题行为</a>
+      <a data-target="sec-data">💾 数据与日志</a>
+      <div class="nav-foot">答题优先级：<br>题库 → AI 兜底<br>改动自动保存</div>
+    </aside>
+
+    <main class="content">
+      <!-- ============ 题库 ============ -->
+      <section id="sec-bank" class="glass">
+        <h2>题库</h2>
+        <p class="hint">
+          题库命中<strong>零成本、速度快、准确率高</strong>，是推荐的免费答题方式。两种来源：
+          ① 挂载 GitHub 开源题库（Raw JSON 链接，兼容 CxKitty 的 questions.json 格式）；
+          ② 导入题库文件（JSON / TXT）。此外，每章提交后的成绩页会<strong>自动积累正确答案</strong>入库。
+          GitHub 搜题库：<a href="https://github.com/search?q=%E8%B6%85%E6%98%9F+%E9%A2%98%E5%BA%93+json&type=repositories" target="_blank">超星 题库 json</a>
+        </p>
+
+        <h3>内置题库</h3>
+        <div id="bank-profiles"></div>
+        <div class="row">
+          <button id="add-bank" class="btn">＋ 新增题库配置</button>
+        </div>
+
+        <h3>本地题库文件</h3>
+        <div class="row">
+          <button id="import-bank-btn" class="btn">导入题库文件</button>
+          <input id="import-bank" type="file" accept=".json,.txt" hidden>
+          <button id="export-bank" class="btn">导出我的题库</button>
+          <span id="bank-stats" class="hint2"></span>
+        </div>
+        <p class="hint">
+          本地题库 = 导入的题库文件 + 成绩页自动积累的正确答案，答题时优先零成本命中。
+          导入兼容 CxKitty questions.json（题目→答案 映射或数组）与"题目|答案"逐行文本；上限 2 万条。
+        </p>
+      </section>
+
+      <!-- ============ AI 答题 ============ -->
+      <section id="sec-ai" class="glass">
+        <h2>AI 答题（题库未命中时兜底）</h2>
+        <p class="hint">
+          接入任意 <strong>OpenAI 兼容接口</strong>（DeepSeek、智谱 GLM、Kimi、通义千问、OpenAI、OneAPI 中转、本地 Ollama 等）。
+          答题准确率取决于模型能力：免费 / 小模型会有错题，配合题库积累可以互补。
+        </p>
+
+        <h3>免费 Key 方案</h3>
+        <div class="grid2">
+          <div class="free-card">
+            <b>智谱 GLM-4-Flash（模型免费）</b>
+            <ol>
+              <li>打开 <a href="https://open.bigmodel.cn" target="_blank">open.bigmodel.cn</a> 注册 / 登录</li>
+              <li>「API Keys」→ 创建并复制</li>
+              <li>点下方按钮生成配置，粘贴 Key</li>
+            </ol>
+            <button class="btn" id="use-glm">填入 GLM-4-Flash 配置</button>
+          </div>
+          <div class="free-card">
+            <b>硅基流动（含免费模型）</b>
+            <ol>
+              <li>打开 <a href="https://cloud.siliconflow.cn" target="_blank">cloud.siliconflow.cn</a> 注册（送额度）</li>
+              <li>「API 密钥」→ 新建并复制</li>
+              <li>点下方按钮生成配置，粘贴 Key</li>
+            </ol>
+            <button class="btn" id="use-siliconflow">填入硅基流动配置</button>
+          </div>
+        </div>
+
+        <h3 style="margin-top:18px">我的 API 配置</h3>
+        <div id="ai-profiles"></div>
+        <div class="row">
+          <button id="add-ai" class="btn primary">＋ 新增 API 配置</button>
+        </div>
+      </section>
+
+      <!-- ============ 答题行为 ============ -->
+      <section id="sec-behavior" class="glass">
+        <h2>答题行为</h2>
+        <div class="ios-group">
+          <div class="ios-row">
+            <span class="ios-label">每题作答间隔（秒）</span>
+            <input id="minDelay" type="number" min="0" step="0.5" class="ios-input">
+          </div>
+          <div class="ios-row">
+            <span class="ios-label">没有获取到答案时</span>
+            <div class="dd ios-dd" id="dd-when"></div>
+          </div>
+          <div class="ios-row">
+            <span class="ios-label">视频弹题处理</span>
+            <div class="dd ios-dd" id="dd-popup"></div>
+          </div>
+          <div class="ios-row">
+            <span class="ios-label">章节有未完成任务点时</span>
+            <div class="dd ios-dd" id="dd-task"></div>
+          </div>
+          <div class="ios-row">
+            <span class="ios-label">图片题目 OCR 识别（已内置 Tesseract，离线可用）</span>
+            <label class="ios-switch"><input id="ocr" type="checkbox"><span class="knob"></span></label>
+          </div>
+          <div class="ios-row">
+            <span class="ios-label">全部题目有作答才允许自动提交</span>
+            <label class="ios-switch"><input id="submitOnlyWhenAll" type="checkbox"><span class="knob"></span></label>
+          </div>
+        </div>
+        <label style="margin-top:16px">答题提示词（system prompt）
+          <textarea id="promptTemplate" rows="7"></textarea>
+        </label>
+        <p class="hint">提示词决定 AI 回复格式，插件按固定格式解析答案；若换模型后解析失败率变高，可强调"只输出答案本身"。</p>
+      </section>
+
+      <!-- ============ 数据与日志 ============ -->
+      <section id="sec-data" class="glass">
+        <h2>数据与日志</h2>
+        <div class="row">
+          <button id="clear-cache" class="btn danger">清空答案缓存</button>
+          <button id="view-logs" class="btn">查看内部日志</button>
+          <button id="clear-logs" class="btn">清空内部日志</button>
+          <span id="storage-usage" class="hint2"></span>
+          <span id="cache-tip" class="hint2"></span>
+        </div>
+        <p class="hint">
+          答案缓存按题干归一化存储（跨章节重复题直接命中），上限 500 条自动淘汰；
+          内部日志记录运行细节（视频控制、诊断信息等），悬浮面板只显示答题关键信息。
+        </p>
+        <pre id="internal-log" hidden style="max-height:320px;overflow:auto;background:var(--field);border:1px solid var(--line);border-radius:10px;padding:10px;font:12px/1.6 ui-monospace,Menlo,Consolas,monospace;color:var(--fg);white-space:pre-wrap;word-break:break-all;"></pre>
+      </section>
+    </main>
+  </div>
+
+  <footer>
+    <button id="save" class="btn primary">保存全部设置</button>
+    <span id="save-tip"></span>
+    <span style="margin-left:auto;color:var(--muted);font-size:12px">学习通刷课助手 X1.0 · 作者 婉安安</span>
+  </footer>
+
+  <script src="../content/cx-core.js"></script>
+  <script src="options.js"></script>
+</body>
+</html>

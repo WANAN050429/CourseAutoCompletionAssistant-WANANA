@@ -1,0 +1,55 @@
+{
+  "manifest_version": 3,
+  "name": "学习通刷课助手",
+  "version": "11.0",
+  "version_name": "X1.0",
+  "author": "婉安安",
+  "description": "超星学习通辅助：自动刷视频（静音/倍速/自动下一节）、AI 自动答题、自动提交，内置离线 OCR。答题接口与模型可自行填写、随时切换，支持任意 OpenAI 兼容接口与自定义题库 API。",
+  "permissions": ["storage", "offscreen"],
+  "host_permissions": ["<all_urls>"],
+  "content_security_policy": {
+    "extension_pages": "script-src 'self' 'wasm-unsafe-eval'; object-src 'self'"
+  },
+  "background": {
+    "service_worker": "background.js"
+  },
+  "options_ui": {
+    "page": "options/options.html",
+    "open_in_tab": true
+  },
+  "action": {
+    "default_popup": "popup/popup.html",
+    "default_title": "学习通刷课助手 X1.0 · 婉安安",
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "48": "icons/icon48.png",
+      "128": "icons/icon128.png"
+    }
+  },
+  "icons": {
+    "16": "icons/icon16.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
+  "content_scripts": [
+    {
+      "matches": ["*://*.chaoxing.com/ananas/modules/video/*", "*://*.chaoxing.cn/ananas/modules/video/*", "*://*.xuexitong.com/ananas/modules/video/*"],
+      "js": ["content/video-main.js"],
+      "world": "MAIN",
+      "run_at": "document_start",
+      "all_frames": true
+    },
+    {
+      "matches": ["*://*.chaoxing.com/*", "*://*.chaoxing.cn/*", "*://*.xuexitong.com/*"],
+      "js": ["content/cx-core.js", "content/video.js", "content/work.js", "content/main.js"],
+      "all_frames": true,
+      "run_at": "document_idle"
+    }
+  ],
+  "web_accessible_resources": [
+    {
+      "matches": ["*://*.chaoxing.com/*", "*://*.chaoxing.cn/*", "*://*.xuexitong.com/*"],
+      "resources": ["lib/cx-decrypt.js"]
+    }
+  ]
+}

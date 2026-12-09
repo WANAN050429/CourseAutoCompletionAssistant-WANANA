@@ -1,0 +1,69 @@
+
+############ daxuesoutijiang ############
+
+--- #0 @130984 ---
+ATUS",()=>k),l.export(n,"SCREEN_CUT_STATUS",()=>O),l.export(n,"AppEvent",()=>I);let c="college_ai_",u="https://passport.daxuesoutijiang.com",d="https://www.daxuesoutijiang.com",p=/mac/i.test(navigator.userAgent),f="Option+C",F="Alt+C",A="screenshot",B="1.17.1",h="edge",m="https://cdn-img.daxuesoutijiang.com/attachfile/dxatf_8e679085683ecefa90ecd1b2b1b53d75_914_915.jpg",g="https://cdn.daxuesoutijiang.com/pc/imgs/dxatf_e7ca0a090147b5d5b5ecb7bda622b93b_500_500.png",b="faq_url",T="sourceAppId",Q="https://docs.qq.com/aio/p/scxqh44sss1jar6?p=e1oi2Q6bB3QF11y8vOrbBS",y={chrome:"https://chromewebstore.google.com/detail/%E
+
+--- #1 @131020 ---
+STATUS",()=>O),l.export(n,"AppEvent",()=>I);let c="college_ai_",u="https://passport.daxuesoutijiang.com",d="https://www.daxuesoutijiang.com",p=/mac/i.test(navigator.userAgent),f="Option+C",F="Alt+C",A="screenshot",B="1.17.1",h="edge",m="https://cdn-img.daxuesoutijiang.com/attachfile/dxatf_8e679085683ecefa90ecd1b2b1b53d75_914_915.jpg",g="https://cdn.daxuesoutijiang.com/pc/imgs/dxatf_e7ca0a090147b5d5b5ecb7bda622b93b_500_500.png",b="faq_url",T="sourceAppId",Q="https://docs.qq.com/aio/p/scxqh44sss1jar6?p=e1oi2Q6bB3QF11y8vOrbBS",y={chrome:"https://chromewebstore.google.com/detail/%E5%A4%A7%E5%AD%A6%E6%90%9C%E9%A2%98%E
+
+--- #2 @131153 ---
+ng.com",p=/mac/i.test(navigator.userAgent),f="Option+C",F="Alt+C",A="screenshot",B="1.17.1",h="edge",m="https://cdn-img.daxuesoutijiang.com/attachfile/dxatf_8e679085683ecefa90ecd1b2b1b53d75_914_915.jpg",g="https://cdn.daxuesoutijiang.com/pc/imgs/dxatf_e7ca0a090147b5d5b5ecb7bda622b93b_500_500.png",b="faq_url",T="sourceAppId",Q="https://docs.qq.com/aio/p/scxqh44sss1jar6?p=e1oi2Q6bB3QF11y8vOrbBS",y={chrome:"https://chromewebstore.google.com/detail/%E5%A4%A7%E5%AD%A6%E6%90%9C%E9%A2%98%E9%85%B1%E6%8F%92%E4%BB%B6/egfkhocobmgeafdbjbphhfdfbmlobgdc",edge:"https://microsoftedge.microsoft.com/addons/detail/%E5%A4%A7%E5%AD%A
+
+--- #3 @131251 ---
+e",m="https://cdn-img.daxuesoutijiang.com/attachfile/dxatf_8e679085683ecefa90ecd1b2b1b53d75_914_915.jpg",g="https://cdn.daxuesoutijiang.com/pc/imgs/dxatf_e7ca0a090147b5d5b5ecb7bda622b93b_500_500.png",b="faq_url",T="sourceAppId",Q="https://docs.qq.com/aio/p/scxqh44sss1jar6?p=e1oi2Q6bB3QF11y8vOrbBS",y={chrome:"https://chromewebstore.google.com/detail/%E5%A4%A7%E5%AD%A6%E6%90%9C%E9%A2%98%E9%85%B1%E6%8F%92%E4%BB%B6/egfkhocobmgeafdbjbphhfdfbmlobgdc",edge:"https://microsoftedge.microsoft.com/addons/detail/%E5%A4%A7%E5%AD%A6%E6%90%9C%E9%A2%98%E9%85%B1%E6%8F%92%E4%BB%B6/abkclgdmdkokpdkbpdkoiiemhcaafbkg",360:"https://ext.
+
+--- #4 @131833 ---
+dkbpdkoiiemhcaafbkg",360:"https://ext.se.360.cn/#/extension-detail?id=apmdjojhgllocphkjhaoonhaekielmfm"},x="https://www.daxuesoutijiang.com/",E=3e3,w=1e3,S={Bound:0,Init:1,Expire:860018,UnBound:860019,RepeatBound:860020};(o=i||(i={})).SUCCESS="success",o.ERROR="error",o.INFO="info",o.DEFAULT="default",(a=s||(s={}))[a.GetUserInfo=0]="GetUserInfo",a[a.UpdateUserInfo=1]="UpdateUserInfo",a[a.GenUuId=2]="GenUuId",a[a.QueryLogin=3]="QueryLogin",a[a.OpenScreenShot=4]="OpenScreenShot",a[a.CloseScreenShot=5]="CloseScreenShot",a[a.Capture=6]="Capture",a[a.Cut=7]="Cut",a[a.InitCut=8]="InitCut",a[a.Search=9]="Search",a[a.GoT
+
+--- #5 @259088 ---
+ta/stats-h5/dist/stats-h5.es5.js"),l=e("./pcuid"),c=e("./storage"),u=e("./vc"),d=o.interopDefault(u);let p="https://www.daxuesoutijiang.com".includes("suanshubang.cc");(0,s.zs).config({plat:"dxstWAP",zpID:"PKD-DXST-C",debug:!1,env:p?"development":"production",logUrl:p?"https://log.kuaiduizuoye.com/log/h5_test":"https://nlog.daxuesoutijiang.com/log/h5_daxuesouti"});let f=(async()=>{try{await (0,s.zs).global({extVersion:(0,d.default)()});let e=await (0,c.storage).get(l.PCUID_KEY),r=e?(0,l.toStatsCuid)(e):"";32===r.length&&(0,s.zs).setCuid(r,!0)}catch(e){console.error("init stats cuid failed",e)}(0,s.zs).init()})(),
+
+############ api/search ############
+
+--- #0 @7100764 ---
+s"),u=e("@components/BrushCourse/hooks/brushVar"),d=e("../dom/actions"),p=e("~components/AiChat/hooks/commonVar"),f=e("@api/search"),F=e("../utils/bookSupport");let A=`${o.LOG_LABEL}[menu]`,B=0,h="",m=null;async function g(e=12e3){let r=Date.now();for(;Date.now()-r<e;){let e=document.querySelector(l.SEL.MENU_ROOT);if(e&&(0,c.getChapterEls)(e).length)return!0;await (0,o.sleep)(300)}return!1}function b(){return{support:!0,unsupportedList:[]}}function T(e,r){r.support?(0,i.setUxyBookAnswerSupport)(e,!0,r.unsupportedLi
+
+--- #1 @7103232 ---
+@components/BrushCourse/hooks/brushVar":"3MFwx","../dom/actions":"kKdou","~components/AiChat/hooks/commonVar":"8t7Ch","@api/search":"8Rr5g","../utils/bookSupport":"hsTbm","@parcel/transformer-js/src/esmodule-helpers.js":"cHUbl"}],kbImo:[function(e,r,n){var o=e("@parcel/transformer-js/src/esmodule-helpers.js");o.defineInteropFlag(n),o.export(n,"uxyState",()=>l),o.export(n,"syncCurrentChapterFromDom",()=>c),o.export(n,"resetUxyBookAnswerSupport",()=>u),o.export(n,"setUxyBookAnswerSupport",()=>d),o.export(n,"markUxyVi
+
+--- #2 @7156784 ---
+@parcel/transformer-js/src/esmodule-helpers.js");o.defineInteropFlag(n),o.export(n,"AnswerBaseHandler",()=>T);var a=e("@api/search"),i=e("@api/vip"),s=e("@components/BrushCourse/hooks/brushFeedback"),l=e("../../state"),c=e("../../utils/utils"),u=e("../../dom/actions"),d=e("../../dom/questions"),p=e("../../dom/selectors"),f=e("./base"),F=e("~components/BrushCourse/hooks/brushVar"),A=e("@components/AiChat/hooks/useNewPanelVar"),B=o.interopDefault(A),h=e("../../utils/report"),m=e("../../utils/bookSupport");let g=`${c.
+
+############ CreateSSE ############
+
+--- #0 @132736 ---
+llShortCuts=17]="GetAllShortCuts",a[a.Active=18]="Active",a[a.GetCheck=19]="GetCheck",a[a.InitBrush=20]="InitBrush",a[a.CreateSSE=21]="CreateSSE",a[a.CloseSSE=22]="CloseSSE",a[a.SSEData=23]="SSEData",a[a.SSEOpen=24]="SSEOpen",a[a.SSEError=25]="SSEError",a[a.SSEClose=26]="SSEClose",a[a.SSEQuestion=27]="SSEQuestion",a[a.BrushExcise=28]="BrushExcise",a[a.GetSpeedValue=29]="GetSpeedValue",a[a.GetExtConfig=30]="GetExtConfig",a[a.WorkExcise=31]="WorkExcise",a[a.WorkExciseDone=32]="WorkExciseDone",a[a.FetchSessionId=33]="FetchSessionId",a[a.StopAiChat=34]="StopAiChat",a[a.GetSessionList=35]="GetSessionList",a[a.GetChatList=36]="GetChatList",a[a.DeleteSession=37]="DeleteSession",a[a.FetchPicSearch=38]="FetchPicSearch",
+
+--- #1 @132751 ---
+="GetAllShortCuts",a[a.Active=18]="Active",a[a.GetCheck=19]="GetCheck",a[a.InitBrush=20]="InitBrush",a[a.CreateSSE=21]="CreateSSE",a[a.CloseSSE=22]="CloseSSE",a[a.SSEData=23]="SSEData",a[a.SSEOpen=24]="SSEOpen",a[a.SSEError=25]="SSEError",a[a.SSEClose=26]="SSEClose",a[a.SSEQuestion=27]="SSEQuestion",a[a.BrushExcise=28]="BrushExcise",a[a.GetSpeedValue=29]="GetSpeedValue",a[a.GetExtConfig=30]="GetExtConfig",a[a.WorkExcise=31]="WorkExcise",a[a.WorkExciseDone=32]="WorkExciseDone",a[a.FetchSessionId=33]="FetchSessionId",a[a.StopAiChat=34]="StopAiChat",a[a.GetSessionList=35]="GetSessionList",a[a.GetChatList=36]="GetChatList",a[a.DeleteSession=37]="DeleteSession",a[a.FetchPicSearch=38]="FetchPicSearch",a[a.ZHSStuStudy
+
+############ FetchSessionId ############
+
+--- #0 @133116 ---
+dValue",a[a.GetExtConfig=30]="GetExtConfig",a[a.WorkExcise=31]="WorkExcise",a[a.WorkExciseDone=32]="WorkExciseDone",a[a.FetchSessionId=33]="FetchSessionId",a[a.StopAiChat=34]="StopAiChat",a[a.GetSessionList=35]="GetSessionList",a[a.GetChatList=36]="GetChatList",a[a.DeleteSession=37]="DeleteSession",a[a.FetchPicSearch=38]="FetchPicSearch",a[a.ZHSStuStudy=39]="ZHSStuStudy",a[a.BrushZhsExcise=40]="BrushZhsExcise",a[a.CaptureVisibleTab=41]="CaptureVisibleTab",a[a.ZHSStuExamWeb=42]="ZHSStuExamWeb",a[a.SwitchToTab=43]="SwitchToTab",a[a.GetCurrentTabId=44]="GetCurrentTabId",a[a.RemoveCurrentTab=45]="RemoveCurrentTab",a[
+
+--- #1 @133136 ---
+nfig=30]="GetExtConfig",a[a.WorkExcise=31]="WorkExcise",a[a.WorkExciseDone=32]="WorkExciseDone",a[a.FetchSessionId=33]="FetchSessionId",a[a.StopAiChat=34]="StopAiChat",a[a.GetSessionList=35]="GetSessionList",a[a.GetChatList=36]="GetChatList",a[a.DeleteSession=37]="DeleteSession",a[a.FetchPicSearch=38]="FetchPicSearch",a[a.ZHSStuStudy=39]="ZHSStuStudy",a[a.BrushZhsExcise=40]="BrushZhsExcise",a[a.CaptureVisibleTab=41]="CaptureVisibleTab",a[a.ZHSStuExamWeb=42]="ZHSStuExamWeb",a[a.SwitchToTab=43]="SwitchToTab",a[a.GetCurrentTabId=44]="GetCurrentTabId",a[a.RemoveCurrentTab=45]="RemoveCurrentTab",a[a.VersionUpdate=46]=
+
+############ Bound: ############
+
+--- #0 @131870 ---
+.se.360.cn/#/extension-detail?id=apmdjojhgllocphkjhaoonhaekielmfm"},x="https://www.daxuesoutijiang.com/",E=3e3,w=1e3,S={Bound:0,Init:1,Expire:860018,UnBound:860019,RepeatBound:860020};(o=i||(i={})).SUCCESS="success",o.ERROR="error",o.INFO="info",o.DEFAULT="default",(a=s||(s={}))[a.GetUserInfo=0]="GetUserInfo",a[a.UpdateUserInfo=1]="UpdateUserInfo",a[a.GenUuId=2]="GenUuId",a[a.QueryLogin=3]="QueryLogin",a[a.OpenScreenShot=4]="OpenScreenShot",a[a.CloseScreenShot=5]="CloseScreenShot",a[a.Capture=6]="Capture",a[a.Cut=7
+
+--- #1 @131901 ---
+d=apmdjojhgllocphkjhaoonhaekielmfm"},x="https://www.daxuesoutijiang.com/",E=3e3,w=1e3,S={Bound:0,Init:1,Expire:860018,UnBound:860019,RepeatBound:860020};(o=i||(i={})).SUCCESS="success",o.ERROR="error",o.INFO="info",o.DEFAULT="default",(a=s||(s={}))[a.GetUserInfo=0]="GetUserInfo",a[a.UpdateUserInfo=1]="UpdateUserInfo",a[a.GenUuId=2]="GenUuId",a[a.QueryLogin=3]="QueryLogin",a[a.OpenScreenShot=4]="OpenScreenShot",a[a.CloseScreenShot=5]="CloseScreenShot",a[a.Capture=6]="Capture",a[a.Cut=7]="Cut",a[a.InitCut=8]="InitCut
+
+############ /search ############
+
+--- #0 @878995 ---
+var a=e("./user");o.exportAll(a,n);var i=e("./login");o.exportAll(i,n);var s=e("./feedback");o.exportAll(s,n);var l=e("./search");o.exportAll(l,n);var c=e("./vip");o.exportAll(c,n);var u=e("./chat");o.exportAll(u,n);var d=e("./reportLog");o.exportAll(d,n)},{"./user":"kCsDh","./login":"g09JX","./feedback":"3ypvu","./search":"8Rr5g","./vip":"3sLbl","./chat":"785n3","./reportLog":"hakau","@parcel/transformer-js/src/esmo
+
+--- #1 @879191 ---
+");o.exportAll(u,n);var d=e("./reportLog");o.exportAll(d,n)},{"./user":"kCsDh","./login":"g09JX","./feedback":"3ypvu","./search":"8Rr5g","./vip":"3sLbl","./chat":"785n3","./reportLog":"hakau","@parcel/transformer-js/src/esmodule-helpers.js":"cHUbl"}],kCsDh:[function(e,r,n){var o,a,i=e("@parcel/transformer-js/src/esmodule-helpers.js");i.defineInteropFlag(n),i.export(n,"getWechatLoginExperiment",()=>p),i.export(n,"fetc
+
+--- #2 @1020484 ---
+-link-icon.png"),eT=i.interopDefault(eb),ev=e("./resource/file-class-icon.png"),eQ=i.interopDefault(ev),ey=e("./resource/search-question-icon.png"),ex=i.interopDefault(ey),eE=e("./resource/textarae-send-btn.png"),ew=i.interopDefault(eE),eS=e("./resource/textarae-send-btn-vip.png"),eC=i.interopDefault(eS),eL=e("./resource/translate-class-icon.png"),ek=i.interopDefault(eL),eO=e("./resource/web-page-class-icon.png"),eI=
+
+--- #3 @1052508 ---
+osting-tips.png":"hmC0s","./resource/default-link-icon.png":"bXapz","./resource/file-class-icon.png":"bpcgY","./resource/search-question-icon.png":"41vkP","./resource/textarae-send-btn.png":"28hnt","./resource/textarae-send-btn-vip.png":"hwxVW","./resource/translate-class-icon.png":"7OwbA","./resource/web-page-class-icon.png":"jV0hl","./resource/tools-more-icon.svg":"hWmaD","./stop/index.vue":"dUdXf","./translate/ind

@@ -1,0 +1,57 @@
+### 文件大小对比（旧 -> 新）
+X brushCx.ac53035b.js  19180 -> 19168
+X cx.0d72b60b.js  14356 -> 16904
+X cxExam.4968e635.js  3041 -> 3150
+X enableCopy.b42c53bc.js  3175 -> 3352
+X videoplayrate.4e59ba0f.js  2773 -> 4778
+X static/background/index.js  612967 -> 762822
+X SideBar.d70b0916.js  9872626 -> 11914376
+
+############ \u63d0\u4ea4\u4f5c\u4e1a ############
+
+--- #0 @7311602 ---
+xt.j-tbntxt");if((0,l.isVisible)(r)&&r?.innerText.includes("\u672c\u6b21\u4f5c\u4e1a\u622a\u6b62\u65f6\u95f4\u5df2\u8fc7\uff0c\u65e0\u6cd5\u6210\u529f\u63d0\u4ea4\u4f5c\u4e1a"))return(0,f.default).show("\u672c\u6b21\u4f5c\u4e1a\u622a\u6b62\u65f6\u95f4\u5df2\u8fc7\uff0c\u65e0\u6cd5\u6210\u529f\u63d0\u4ea4\u4f5c\u4e1a"),{status:"success"};let n=document.querySelector(s.MOOC_SEL.HOMEWORK_SUBMIT);return(n&&((0,i.APMPlusSendEvent)("mooc163_exam_work_homework_click",{type:"brush_mooc163"},{}),(0,l.robustClick)(n)),await (0,a.sleep)(5e3),this.shouldStop())?{status:"interrupted",reason:"aborted"}:{status:"success"}}constructor(...e){super(...e),this.
+
+--- #1 @7311745 ---
+0\u529f\u63d0\u4ea4\u4f5c\u4e1a"))return(0,f.default).show("\u672c\u6b21\u4f5c\u4e1a\u622a\u6b62\u65f6\u95f4\u5df2\u8fc7\uff0c\u65e0\u6cd5\u6210\u529f\u63d0\u4ea4\u4f5c\u4e1a"),{status:"success"};let n=document.querySelector(s.MOOC_SEL.HOMEWORK_SUBMIT);return(n&&((0,i.APMPlusSendEvent)("mooc163_exam_work_homework_click",{type:"brush_mooc163"},{}),(0,l.robustClick)(n)),await (0,a.sleep)(5e3),this.shouldStop())?{status:"interrupted",reason:"aborted"}:{status:"success"}}constructor(...e){super(...e),this.name="work-homework"}}},{"~utils/util":"gj4Vl","~utils/aegis":"eihQX","../../dom/selectors":"6QsiP","../../dom/actions":"jQFhh","../answer/solv
+
+############ \u786e\u8ba4\u63d0\u4ea4 ############
+(not found)
+
+############ handleSubmitAll ############
+
+--- #0 @6298120 ---
+andleShortAnswer",()=>I),o.export(n,"handleLineAnswer",()=>M),o.export(n,"handleUnSupportAnswer",()=>P),o.export(n,"handleTmpSave",()=>D),o.export(n,"handleSubmitAll",()=>H),o.export(n,"handleSaveAllExcise",()=>R),o.export(n,"handleUploadAllQuestion",()=>V);var a=e("@common/types/msg-types"),i=e("@utils/chrome"),s=e("@utils/storage"),l=e("@utils/util"),c=e("html2canvas"),u=o.interopDefault(c),d=e("@components/BrushCourse/dom"),p=e("./table.js"),f=e("~utils/aegis");let F=!1,A=async()=>{let e=new URLSearchParams(location.search),r=e.get("courseId"),n="";console.log("courseIdcourseId",r,e);let o=await (0,s.storage).get("courseList");return o?(console.log("courseName>>>>>>>>",n=o[r]||""),n?(0,s.storage).set("courseName",n):(0,s.storage).set("courseName","")):(n="",(0,s.storage).set("courseName","")),{courseName:n,courseId:r}},B=e=>{let r=["vi
+
+--- #1 @6926180 ---
+),x=async(e,r)=>r.aborted?"aborted":(await (0,s.handleTmpSave)(e),!r.aborted||"aborted"),E=async(e,r)=>{if(r.aborted)return"aborted";let n=await (0,s.handleSubmitAll)(e);return r.aborted?"aborted":n},w=async(e,r)=>{if(await (0,F.sleep)(5e3,r),r.aborted)return"aborted";try{let n=await g(B.currentWorkTask.value||e,r);if(r.aborted)return"aborted";return"complete"===n.status||"pendingReview"===n.status}catch(e){return!1}}},{html2canvas:"4ZWy3","@utils/cxDom":"5Fjnv","@utils/mathToPng":"2XEl5","@utils/track":"bPpm6","~components/BrushCourse/dom":"HfTBN","~components/BrushCourse/hooks/brushVar":"3MFwx","~utils/chrome":"cDzj8","~common/types/msg-types":"DqRFE","../runner/taskSession":"8D4jr","./iframes":"eAqLh","../state":"2WrlQ","@parcel/transformer-js/src/esmodule-helpers.js":"cHUbl"}],"2XEl5":[function(e,r,n){var o=e("@parcel/transformer-js/s
+
+############ handleSaveAllExcise ############
+
+--- #0 @6298156 ---
+"handleLineAnswer",()=>M),o.export(n,"handleUnSupportAnswer",()=>P),o.export(n,"handleTmpSave",()=>D),o.export(n,"handleSubmitAll",()=>H),o.export(n,"handleSaveAllExcise",()=>R),o.export(n,"handleUploadAllQuestion",()=>V);var a=e("@common/types/msg-types"),i=e("@utils/chrome"),s=e("@utils/storage"),l=e("@utils/util"),c=e("html2canvas"),u=o.interopDefault(c),d=e("@components/BrushCourse/dom"),p=e("./table.js"),f=e("~utils/aegis");let F=!1,A=async()=>{let e=new URLSearchParams(location.search),r=e.get("courseId"),n="";console.log("courseIdcourseId",r,e);let o=await (0,s.storage).get("courseList");return o?(console.log("courseName>>>>>>>>",n=o[r]||""),n?(0,s.storage).set("courseName",n):(0,s.storage).set("courseName","")):(n="",(0,s.storage).set("courseName","")),{courseName:n,courseId:r}},B=e=>{let r=["video","pdf","work","audio","live","in
+
+--- #1 @6925985 ---
+ 0)}catch(e){}return r.aborted?{status:"aborted"}:{status:"filled",submitSafe:!1,reason:"fillFailed"}}},y=async(e,r)=>r.aborted?"aborted":(await (0,s.handleSaveAllExcise)(e),!r.aborted||"aborted"),x=async(e,r)=>r.aborted?"aborted":(await (0,s.handleTmpSave)(e),!r.aborted||"aborted"),E=async(e,r)=>{if(r.aborted)return"aborted";let n=await (0,s.handleSubmitAll)(e);return r.aborted?"aborted":n},w=async(e,r)=>{if(await (0,F.sleep)(5e3,r),r.aborted)return"aborted";try{let n=await g(B.currentWorkTask.value||e,r);if(r.aborted)return"aborted";return"complete"===n.status||"pendingReview"===n.status}catch(e){return!1}}},{html2canvas:"4ZWy3","@utils/cxDom":"5Fjnv","@utils/mathToPng":"2XEl5","@utils/track":"bPpm6","~components/BrushCourse/dom":"HfTBN","~components/BrushCourse/hooks/brushVar":"3MFwx","~utils/chrome":"cDzj8","~common/types/msg-types":"
+
+############ handleTmpSave ############
+
+--- #0 @6298086 ---
+uploadParams",()=>O),o.export(n,"handleShortAnswer",()=>I),o.export(n,"handleLineAnswer",()=>M),o.export(n,"handleUnSupportAnswer",()=>P),o.export(n,"handleTmpSave",()=>D),o.export(n,"handleSubmitAll",()=>H),o.export(n,"handleSaveAllExcise",()=>R),o.export(n,"handleUploadAllQuestion",()=>V);var a=e("@common/types/msg-types"),i=e("@utils/chrome"),s=e("@utils/storage"),l=e("@utils/util"),c=e("html2canvas"),u=o.interopDefault(c),d=e("@components/BrushCourse/dom"),p=e("./table.js"),f=e("~utils/aegis");let F=!1,A=async()=>{let e=new URLSearchParams(location.search),r=e.get("courseId"),n="";console.log("courseIdcourseId",r,e);let o=await (0,s.storage).get("courseList");return o?(console.log("courseName>>>>>>>>",n=o[r]||""),n?(0,s.storage).set("courseName",n):(0,s.storage).set("courseName","")):(n="",(0,s.storage).set("courseName","")),{courseNa
+
+--- #1 @6926078 ---
+Failed"}}},y=async(e,r)=>r.aborted?"aborted":(await (0,s.handleSaveAllExcise)(e),!r.aborted||"aborted"),x=async(e,r)=>r.aborted?"aborted":(await (0,s.handleTmpSave)(e),!r.aborted||"aborted"),E=async(e,r)=>{if(r.aborted)return"aborted";let n=await (0,s.handleSubmitAll)(e);return r.aborted?"aborted":n},w=async(e,r)=>{if(await (0,F.sleep)(5e3,r),r.aborted)return"aborted";try{let n=await g(B.currentWorkTask.value||e,r);if(r.aborted)return"aborted";return"complete"===n.status||"pendingReview"===n.status}catch(e){return!1}}},{html2canvas:"4ZWy3","@utils/cxDom":"5Fjnv","@utils/mathToPng":"2XEl5","@utils/track":"bPpm6","~components/BrushCourse/dom":"HfTBN","~components/BrushCourse/hooks/brushVar":"3MFwx","~utils/chrome":"cDzj8","~common/types/msg-types":"DqRFE","../runner/taskSession":"8D4jr","./iframes":"eAqLh","../state":"2WrlQ","@parcel/transf
+
+############ bluebtn ############
+(not found)
+
+############ layui ############
+(not found)
+
+############ \u6682\u5b58 ############
+
+--- #0 @6913574 ---
+}},m=()=>{(0,i.report).unsupported(`\u6d4b\u9a8c\u5185\u5b58\u5728\u4e0d\u652f\u6301\u5185\u5bb9\uff0c\u4e3a\u4fdd\u62a4\u60a8\u7684\u6210\u7ee9\u5df2\u6682\u5b58\u7b54\u6848\uff0c\u8bf7\u5728\u52a9\u624b\u8fd0\u884c\u7ed3\u675f\u540e\u81ea\u67e5\u5e76\u63d0\u4ea4\uff1a${(0,c.getCurrentWorkTaskName)()}`,{toast:!1,type:"answer_incomplete"})},g=async(e,r,n,o)=>{(0,i.report).event("BRUSH_CX_EXCISE_TMP_SAVE_FOR_UNSAFE_SUBMIT",{reason:o,taskName:(0,c.getCurrentWorkTaskName)(),safeCount:`${A(n)}`,total:`${n.total}`,topicDoneArr:h(n.doneFlags),topicSu
+
+--- #1 @7243572 ---
+}();return i.has(e)?null:(i.add(e),`\u6d4b\u9a8c\u5185\u5b58\u5728\u672a\u8bc6\u522b\u5185\u5bb9\uff0c\u4e3a\u4fdd\u62a4\u60a8\u7684\u6210\u7ee9\u5df2\u6682\u5b58\u7b54\u6848\uff0c\u8bf7\u5728\u52a9\u624b\u8fd0\u884c\u7ed3\u675f\u540e\u81ea\u67e5\u5e76\u63d0\u4ea4\uff1a${l()}`)}function u(){i.clear()}},{"../state":"kbImo","@parcel/transformer-js/src/esmodule-helpers.js":"cHUbl"}],hxuvG:[function(e,r,n){var o=e("@parcel/transformer-js/src/esmodule-helpers.js");o.defineInteropFlag(n),o.export(n,"OralRecordHandler",()=>f);var a=e("../../dom/action

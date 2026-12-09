@@ -1,0 +1,192 @@
+
+########## static/background/index.js (len=612967) ##########
+
+=== TiMu === (not found)
+
+=== Zy_ulTop === (not found)
+
+=== answerCard === (not found)
+
+=== checkAnswer === (not found)
+
+=== prevNextFocus === (not found)
+
+=== UE.getEditor === (not found)
+
+=== saveButton === (not found)
+
+=== nodeItem === (not found)
+
+=== dowork @609748 ===
+com/mooc-ans/mycourse/studentstudy*"],world:"MAIN",runAt:"document_end"},{id:"srcContentsCxExam",js:[(0,c.default).split("/").pop().split("?")[0]],matches:["https://*.chaoxing.com/mooc-ans/mooc2/work/dowork*","https://*.chaoxing.com/exam-ans/mooc2/exam/preview*"],runAt:"document_end",world:"MAIN"},{id:"srcContentsEnableCopy",js:[(0,u.default).split("/").pop().split("?")[0]],matches:["https://*.chaoxing.com/mooc-ans/mooc2/work/dowork*","https://*.chaoxing.com/exam-ans/mooc2/exam/preview*","https://*.chaoxing.com/exam-ans/exam/test/reVersionTestStartNew*"],runAt:"document_end",world:"MAIN"},{id:"srcContentsIcveWorkEditor",js:[(0,l.default).split("/").pop().split("?")[0]],matches:["https://ai.i
+
+=== dowork @609978 ===
+om/exam-ans/mooc2/exam/preview*"],runAt:"document_end",world:"MAIN"},{id:"srcContentsEnableCopy",js:[(0,u.default).split("/").pop().split("?")[0]],matches:["https://*.chaoxing.com/mooc-ans/mooc2/work/dowork*","https://*.chaoxing.com/exam-ans/mooc2/exam/preview*","https://*.chaoxing.com/exam-ans/exam/test/reVersionTestStartNew*"],runAt:"document_end",world:"MAIN"},{id:"srcContentsIcveWorkEditor",js:[(0,l.default).split("/").pop().split("?")[0]],matches:["https://ai.icve.com.cn/preview-exam/*"],runAt:"document_end",world:"MAIN"},{id:"srcContentsVideoplayrate",js:[(0,b.default).split("/").pop().split("?")[0]],matches:["https://*.chaoxing.com/ananas/modules/video/*"],world:"MAIN",allFrames:!0,ru
+
+=== doHomeWork === (not found)
+
+=== BrushExcise @11795 ===
+CreateSSE=23]="CreateSSE",n[n.CloseSSE=24]="CloseSSE",n[n.SSEData=25]="SSEData",n[n.SSEOpen=26]="SSEOpen",n[n.SSEError=27]="SSEError",n[n.SSEClose=28]="SSEClose",n[n.SSEQuestion=29]="SSEQuestion",n[n.BrushExcise=30]="BrushExcise",n[n.GetSpeedValue=31]="GetSpeedValue",n[n.GetExtConfig=32]="GetExtConfig",n[n.WorkExcise=33]="WorkExcise",n[n.WorkExciseDone=34]="WorkExciseDone",n[n.FetchSessionId=35]="FetchSessionId",n[n.StopAiChat=36]="StopAiChat",n[n.GetSessionList=37]="GetSessionList",n[n.GetChatList=38]="GetChatList",n[n.DeleteSession=39]="DeleteSession",n[n.FetchPicSearch=40]="FetchPicSearch",n[n.ZHSStuStudy=41]="ZHSStuStudy",n[n.BrushZhsExcise=42]="BrushZhsExcise",n[n.CaptureVisibleTab=43]=
+
+=== BrushExcise @11812 ===
+eateSSE",n[n.CloseSSE=24]="CloseSSE",n[n.SSEData=25]="SSEData",n[n.SSEOpen=26]="SSEOpen",n[n.SSEError=27]="SSEError",n[n.SSEClose=28]="SSEClose",n[n.SSEQuestion=29]="SSEQuestion",n[n.BrushExcise=30]="BrushExcise",n[n.GetSpeedValue=31]="GetSpeedValue",n[n.GetExtConfig=32]="GetExtConfig",n[n.WorkExcise=33]="WorkExcise",n[n.WorkExciseDone=34]="WorkExciseDone",n[n.FetchSessionId=35]="FetchSessionId",n[n.StopAiChat=36]="StopAiChat",n[n.GetSessionList=37]="GetSessionList",n[n.GetChatList=38]="GetChatList",n[n.DeleteSession=39]="DeleteSession",n[n.FetchPicSearch=40]="FetchPicSearch",n[n.ZHSStuStudy=41]="ZHSStuStudy",n[n.BrushZhsExcise=42]="BrushZhsExcise",n[n.CaptureVisibleTab=43]="CaptureVisibleTa
+
+=== WorkExcise @11903 ===
+n.SSEError=27]="SSEError",n[n.SSEClose=28]="SSEClose",n[n.SSEQuestion=29]="SSEQuestion",n[n.BrushExcise=30]="BrushExcise",n[n.GetSpeedValue=31]="GetSpeedValue",n[n.GetExtConfig=32]="GetExtConfig",n[n.WorkExcise=33]="WorkExcise",n[n.WorkExciseDone=34]="WorkExciseDone",n[n.FetchSessionId=35]="FetchSessionId",n[n.StopAiChat=36]="StopAiChat",n[n.GetSessionList=37]="GetSessionList",n[n.GetChatList=38]="GetChatList",n[n.DeleteSession=39]="DeleteSession",n[n.FetchPicSearch=40]="FetchPicSearch",n[n.ZHSStuStudy=41]="ZHSStuStudy",n[n.BrushZhsExcise=42]="BrushZhsExcise",n[n.CaptureVisibleTab=43]="CaptureVisibleTab",n[n.ZHSStuExamWeb=44]="ZHSStuExamWeb",n[n.SwitchToTab=45]="SwitchToTab",n[n.GetCurrentTa
+
+=== WorkExcise @11919 ===
+SSEError",n[n.SSEClose=28]="SSEClose",n[n.SSEQuestion=29]="SSEQuestion",n[n.BrushExcise=30]="BrushExcise",n[n.GetSpeedValue=31]="GetSpeedValue",n[n.GetExtConfig=32]="GetExtConfig",n[n.WorkExcise=33]="WorkExcise",n[n.WorkExciseDone=34]="WorkExciseDone",n[n.FetchSessionId=35]="FetchSessionId",n[n.StopAiChat=36]="StopAiChat",n[n.GetSessionList=37]="GetSessionList",n[n.GetChatList=38]="GetChatList",n[n.DeleteSession=39]="DeleteSession",n[n.FetchPicSearch=40]="FetchPicSearch",n[n.ZHSStuStudy=41]="ZHSStuStudy",n[n.BrushZhsExcise=42]="BrushZhsExcise",n[n.CaptureVisibleTab=43]="CaptureVisibleTab",n[n.ZHSStuExamWeb=44]="ZHSStuExamWeb",n[n.SwitchToTab=45]="SwitchToTab",n[n.GetCurrentTabId=46]="GetCurr
+
+=== fillBlank === (not found)
+
+=== Py_TItle === (not found)
+
+=== singleQ === (not found)
+
+=== multiQ === (not found)
+
+=== judgeQ === (not found)
+
+=== shortAnswer === (not found)
+
+=== losingWork === (not found)
+
+=== uEditor === (not found)
+
+=== edui === (not found)
+
+=== getEditor === (not found)
+
+########## main.7ee886d8.js (len=140850) ##########
+
+=== TiMu === (not found)
+
+=== Zy_ulTop === (not found)
+
+=== answerCard === (not found)
+
+=== checkAnswer === (not found)
+
+=== prevNextFocus === (not found)
+
+=== UE.getEditor === (not found)
+
+=== saveButton === (not found)
+
+=== nodeItem === (not found)
+
+=== dowork === (not found)
+
+=== doHomeWork === (not found)
+
+=== BrushExcise @10972 ===
+CreateSSE=23]="CreateSSE",n[n.CloseSSE=24]="CloseSSE",n[n.SSEData=25]="SSEData",n[n.SSEOpen=26]="SSEOpen",n[n.SSEError=27]="SSEError",n[n.SSEClose=28]="SSEClose",n[n.SSEQuestion=29]="SSEQuestion",n[n.BrushExcise=30]="BrushExcise",n[n.GetSpeedValue=31]="GetSpeedValue",n[n.GetExtConfig=32]="GetExtConfig",n[n.WorkExcise=33]="WorkExcise",n[n.WorkExciseDone=34]="WorkExciseDone",n[n.FetchSessionId=35]="FetchSessionId",n[n.StopAiChat=36]="StopAiChat",n[n.GetSessionList=37]="GetSessionList",n[n.GetChatList=38]="GetChatList",n[n.DeleteSession=39]="DeleteSession",n[n.FetchPicSearch=40]="FetchPicSearch",n[n.ZHSStuStudy=41]="ZHSStuStudy",n[n.BrushZhsExcise=42]="BrushZhsExcise",n[n.CaptureVisibleTab=43]=
+
+=== BrushExcise @10989 ===
+eateSSE",n[n.CloseSSE=24]="CloseSSE",n[n.SSEData=25]="SSEData",n[n.SSEOpen=26]="SSEOpen",n[n.SSEError=27]="SSEError",n[n.SSEClose=28]="SSEClose",n[n.SSEQuestion=29]="SSEQuestion",n[n.BrushExcise=30]="BrushExcise",n[n.GetSpeedValue=31]="GetSpeedValue",n[n.GetExtConfig=32]="GetExtConfig",n[n.WorkExcise=33]="WorkExcise",n[n.WorkExciseDone=34]="WorkExciseDone",n[n.FetchSessionId=35]="FetchSessionId",n[n.StopAiChat=36]="StopAiChat",n[n.GetSessionList=37]="GetSessionList",n[n.GetChatList=38]="GetChatList",n[n.DeleteSession=39]="DeleteSession",n[n.FetchPicSearch=40]="FetchPicSearch",n[n.ZHSStuStudy=41]="ZHSStuStudy",n[n.BrushZhsExcise=42]="BrushZhsExcise",n[n.CaptureVisibleTab=43]="CaptureVisibleTa
+
+=== WorkExcise @11080 ===
+n.SSEError=27]="SSEError",n[n.SSEClose=28]="SSEClose",n[n.SSEQuestion=29]="SSEQuestion",n[n.BrushExcise=30]="BrushExcise",n[n.GetSpeedValue=31]="GetSpeedValue",n[n.GetExtConfig=32]="GetExtConfig",n[n.WorkExcise=33]="WorkExcise",n[n.WorkExciseDone=34]="WorkExciseDone",n[n.FetchSessionId=35]="FetchSessionId",n[n.StopAiChat=36]="StopAiChat",n[n.GetSessionList=37]="GetSessionList",n[n.GetChatList=38]="GetChatList",n[n.DeleteSession=39]="DeleteSession",n[n.FetchPicSearch=40]="FetchPicSearch",n[n.ZHSStuStudy=41]="ZHSStuStudy",n[n.BrushZhsExcise=42]="BrushZhsExcise",n[n.CaptureVisibleTab=43]="CaptureVisibleTab",n[n.ZHSStuExamWeb=44]="ZHSStuExamWeb",n[n.SwitchToTab=45]="SwitchToTab",n[n.GetCurrentTa
+
+=== WorkExcise @11096 ===
+SSEError",n[n.SSEClose=28]="SSEClose",n[n.SSEQuestion=29]="SSEQuestion",n[n.BrushExcise=30]="BrushExcise",n[n.GetSpeedValue=31]="GetSpeedValue",n[n.GetExtConfig=32]="GetExtConfig",n[n.WorkExcise=33]="WorkExcise",n[n.WorkExciseDone=34]="WorkExciseDone",n[n.FetchSessionId=35]="FetchSessionId",n[n.StopAiChat=36]="StopAiChat",n[n.GetSessionList=37]="GetSessionList",n[n.GetChatList=38]="GetChatList",n[n.DeleteSession=39]="DeleteSession",n[n.FetchPicSearch=40]="FetchPicSearch",n[n.ZHSStuStudy=41]="ZHSStuStudy",n[n.BrushZhsExcise=42]="BrushZhsExcise",n[n.CaptureVisibleTab=43]="CaptureVisibleTab",n[n.ZHSStuExamWeb=44]="ZHSStuExamWeb",n[n.SwitchToTab=45]="SwitchToTab",n[n.GetCurrentTabId=46]="GetCurr
+
+=== fillBlank === (not found)
+
+=== Py_TItle === (not found)
+
+=== singleQ === (not found)
+
+=== multiQ === (not found)
+
+=== judgeQ === (not found)
+
+=== shortAnswer === (not found)
+
+=== losingWork === (not found)
+
+=== uEditor === (not found)
+
+=== edui === (not found)
+
+=== getEditor === (not found)
+
+########## SideBar.d70b0916.js (len=9872626) ##########
+
+=== TiMu @5792357 ===
+UJmBDZJLPfxCMXrAMFd0hE6qh2QsJO1VxDA3o%2F8o6tdn57PmqC%2FTr0gB4vJ90I5wpozzeU0tG56uw2Y3XnwtX15ZZVf5INqBn2wJrCQmxPtpKLXCgfoWTSbW4LwYJpmicZ8hDROwXLoqGvu8ohLMynhe9boY8PBuT2SmKPyrBJ6AUdoNalb70JOxA0o0KPn9900nTiMutLIlYPGj%2F90x3jlLwOM6ag20RgKanqtE9CWwOgJnzg7IKJNg%2FfjUvIUDzmnV%2BCYf4ciMGUH1qC6LHJxwj1lqPNJZf1FzFLR%2BOsnnMjyl5FTv0%2F%2B1j30CeCoXBcPLHAgia22ECp87n9KK%2BcNaNN3ykIHTbiyOanFLSWmcBNWnK8qQ%2BhaL4T2GOOy8tLhMpsRWHOw%2Ff9YB75oTzGcK5On5aq4HT1aPuUfdzslC2OYJRYIYZBLcDQkEukZZGTvrGfCT9sDtfEqedq4RyfuZw3Mj9Z8X1MB6T8X7dU33GZuBhn9W4t3Ii96RzY6vbNiSbOl7G8LyzBEiUFKkIlY62rcCdqP%2FiFGnHCT6NkeJBLPIIOkgCRDhhRKwHadmbc3TgiDvOiuSBjbLUbfQZpbytcgGgMHEtc559kRQDF9Ai8uG666UM0NPeRkSfOSOnTSHf22OCTr98iOyVjiJBGE8IfjxOiSZT3kq
+
+=== Zy_ulTop @2674738 ===
+Itle")?.innerText,n=e?.getAttribute("data"),a="",o=e.querySelector(".Zy_TItle .clearfix.fontLabel")?.innerText;a+=e.querySelector(".Zy_TItle .clearfix.fontLabel").outerHTML;let l=e.querySelectorAll(".Zy_ulTop li");a+=e.querySelector(".Zy_ulTop")?.outerHTML||"";let i=[],s="",c="";Array.from(l)?.length&&(i=Array.from(l).map(e=>e?.innerText)),["\u3010\u5355\u9009\u9898\u3011","\u3010\u591a\u9009\u9898\u3011","\u3010\u5224\u65ad\u9898\u3011"].includes(r?.trim())?(c=e.querySelector(".newAnswerBx .correctAnswer")?.innerText||"",s=e.querySelector(".newAnswerBx .myAnswer")?.innerText||""):(c=e.querySelector(".correctAnswerBx")?.innerText||"",s=e.querySelector(".myAllAnswerBx")?.innerText||"");let u=
+
+=== Zy_ulTop @2674773 ===
+("data"),a="",o=e.querySelector(".Zy_TItle .clearfix.fontLabel")?.innerText;a+=e.querySelector(".Zy_TItle .clearfix.fontLabel").outerHTML;let l=e.querySelectorAll(".Zy_ulTop li");a+=e.querySelector(".Zy_ulTop")?.outerHTML||"";let i=[],s="",c="";Array.from(l)?.length&&(i=Array.from(l).map(e=>e?.innerText)),["\u3010\u5355\u9009\u9898\u3011","\u3010\u591a\u9009\u9898\u3011","\u3010\u5224\u65ad\u9898\u3011"].includes(r?.trim())?(c=e.querySelector(".newAnswerBx .correctAnswer")?.innerText||"",s=e.querySelector(".newAnswerBx .myAnswer")?.innerText||""):(c=e.querySelector(".correctAnswerBx")?.innerText||"",s=e.querySelector(".myAllAnswerBx")?.innerText||"");let u=e.querySelector(".newAnswerBx .answ
+
+=== answerCard === (not found)
+
+=== checkAnswer === (not found)
+
+=== prevNextFocus @147552 ===
+rushStatus.stop;return}(0,X.APMPlusSendEvent)("BRUSH_CX_TEXT_PROCESS",{type:"brush_cx"},{}),en.brushState.brushStatus=en.BrushStatus.processing,en.brushState.playing=!0;let e=document.querySelector("#prevNextFocus");"visible"===document.visibilityState&&e.scrollIntoView(),setTimeout(()=>{let e=document.querySelector("#prevNextFocusNext");"1"===eA.value?e&&window?.getComputedStyle(e).display==="block"?(en.brushState.playing&&!el.value&&e?.click(),console.log("brushState.brushStatus",en.brushState.brushStatus),(0,X.APMPlusSendEvent)("BRUSH_CX_TEXT_DONE",{type:"brush_cx"},{}),tA(),en.brushState.brushStatus=en.BrushStatus.done):((0,X.APMPlusSendEvent)("BRUSH_CX_COMPLETE",{type:"brush_cx"},{}),en
+
+=== prevNextFocus @147672 ===
+.BrushStatus.processing,en.brushState.playing=!0;let e=document.querySelector("#prevNextFocus");"visible"===document.visibilityState&&e.scrollIntoView(),setTimeout(()=>{let e=document.querySelector("#prevNextFocusNext");"1"===eA.value?e&&window?.getComputedStyle(e).display==="block"?(en.brushState.playing&&!el.value&&e?.click(),console.log("brushState.brushStatus",en.brushState.brushStatus),(0,X.APMPlusSendEvent)("BRUSH_CX_TEXT_DONE",{type:"brush_cx"},{}),tA(),en.brushState.brushStatus=en.BrushStatus.done):((0,X.APMPlusSendEvent)("BRUSH_CX_COMPLETE",{type:"brush_cx"},{}),en.brushState.brushStatus=en.BrushStatus.complete):(en.brushState.playing=!1,(0,X.APMPlusSendEvent)("BRUSH_CX_AUTO_JUMP",{
+
+=== UE.getEditor === (not found)
+
+=== saveButton @3699065 ===
+lector("iframe");let o=r.replace(/^#+|#+$/g,"").split("#");c?.length===1&&o?.length>1&&(o=[o?.join(";")]);let l=a.getAttribute("name"),i=o[e]?.trim(),u=i||"undefined",d=n?.querySelector(".savebtndiv .saveButtonClass");d?setTimeout(()=>{(0,A.sendToBackground)({messageType:B.CommonMsgEventType.BrushCxUeditorSetContent,data:{name:l,content:u}})},300*e):(0,A.sendToBackground)({messageType:B.CommonMsgEventType.BrushCxUeditorSetContent,data:{name:l,content:u}})}},N=e=>{let{option:r,answer:n,historyResult:a}=e,l=document.getElementsByClassName("questionLi")[e.index];"visible"===document.visibilityState&&l.scrollIntoView();let i=S(e.index);if(o.hasDoneTask.value===o.ExamAnswerMode.skip&&i)return;let
+
+=== saveButton @3699842 ===
+lector("iframe"),console.log("\u5904\u7406\u9875\u9762\u7684\u903b\u8f91");let u=r.replace(/^#+|#+$/g,"").replace(/#+/g,","),d=u||"undefined",p=c.getAttribute("name"),f=s?.querySelector(".savebtndiv .saveButtonClass");f?setTimeout(()=>{(0,A.sendToBackground)({messageType:B.CommonMsgEventType.BrushCxUeditorSetContent,data:{name:p,content:`${d}`}})},300):(0,A.sendToBackground)({messageType:B.CommonMsgEventType.BrushCxUeditorSetContent,data:{name:p,content:`${d}`}})},D=e=>{let r=document.querySelector("#dx-sibebar-container").shadowRoot.querySelectorAll(".exam-topics-li");r&&r.length&&r[e].scrollIntoView({behavior:"smooth",block:"center"})},P=r=>{o.notAccurateCount.value+=r?.isAccurate===0?1:0,
+
+=== nodeItem === (not found)
+
+=== dowork @121902 ===
+0,L.computed)(()=>location.pathname.includes("/exam-ans/exam/test/reVersionTestStartNew")||location.pathname.includes("/exam-ans/mooc2/exam/preview")||location.pathname.includes("/mooc-ans/mooc2/work/dowork")||location.pathname.includes("/exam-ans/exam/test/reVersionPaperMarkContentNew")||location.pathname.includes("/mooc-ans/mooc2/work/view")),M=(0,L.ref)(""),H=(0,L.ref)({x:100,y:100}),V=(0,L.ref)(!1),{clickOutEl:q}=(0,I.useClickOut)(()=>{f.value=!1}),G=(0,L.ref)([]),Y=(0,L.ref)([]),X=(0,L.ref)({}),W=(0,L.ref)(!1),K=(0,L.ref)(!1);(0,L.provide)("resultList",{list:G}),(0,L.provide)("multiResultList",{multiList:Y}),(0,L.provide)("resultInfo",{info:X}),(0,L.provide)("isMultiQuestions",{isMultiQ
+
+=== dowork @136209 ===
+},{label:"1.75\u500d",value:"1.75"},{label:"2\u500d",value:"2"}],c=s.concat([]),u=["chaoxing.com/mycourse/studentstudy","chaoxing.com/mooc-ans/mycourse/studentstudy","chaoxing.com/mooc-ans/mooc2/work/dowork","chaoxing.com/exam-ans/exam/test/reVersionTestStartNew","chaoxing.com/exam-ans/mooc2/exam/preview","chaoxing.com","zhihuishu.com","yuketang.cn","icve.com.cn","icourse163.org"],d=window.location.origin.includes(".zhihuishu.com"),p=window.location.origin.includes(".yuketang.cn"),f=window.location.origin.includes(".icve.com.cn"),F=window.location.origin.includes(".icourse163.org"),A=window.location.origin.includes(".chaoxing.com"),B=window.location.href.includes("chaoxing.com/mycourse/stude
+
+=== doHomeWork === (not found)
+
+=== BrushExcise @146512 ===
+y({historyResult:ea.value,questionText:n,options:a,llmType:l?"img":"",questionType:o,questionFrom:"video",iframeIndex:e,exciseUrl:window?.location?.href})},{}),i.postMessage({body:{type:V.MessageType.BrushExcise,message:{base64:s,historyResult:ea.value,questionText:n,options:a,llmType:l?"img":"",questionType:o,questionFrom:"video",iframeIndex:e,exciseUrl:window?.location?.href}}})},2e3)}},eJ=()=>location.href.includes("#/learn/content?type=detail")||location.href.includes("#/learn/hw?id=")||location.href.includes("#/learn/quiz?id=")||location.href.includes("#/learn/examObject?eid=")||location.href.includes("/mooc/main/newExam"),e_=()=>{en.brushState.playing=!1,A.isChaoXingStudy?document.quer
+
+=== BrushExcise @167969 ===
+40e\u518d\u8bd5(${e})`:en.toastText.value=`\u7f51\u7edc\u53d1\u751f\u5f02\u5e38\uff0c\u8bf7\u68c0\u67e5\u7f51\u7edc`},tT=e=>{eF.value=e.message.speed.value},tk=e=>{let r=e.message.result;console.log("BrushExcise",e.message),0===e.message.errNo?((0,X.APMPlusSendEvent)("BRUSH_CX_VIDEO_EXAM_RESPONSE",{type:"brush_cx",result:JSON.stringify(r)},{}),tF(r)):4002===e.message.errNo?(en.brushState.playing=!1,en.brushState.brushStatus=en.BrushStatus.stop,B.value=V.BRUSH_STATUS.INIT,tS(!!r?.isVip,!1)):tC(e.message?.errNo)},tI=e=>{let r=e.message.result;if(0===e.message.errNo){en.reachLimit.value=!1,(0,q.zstrack)({name:"DT_002",time:+new Date,examIndex:e.message?.result?.index}),(0,X.APMPlusSendEvent)("B
+
+=== WorkExcise @166509 ===
+[0]);let e=await (0,K.default)(a,{allowTaint:!0,useCORS:!0,logging:!0});p=e.toDataURL("image/jpeg",.8),console.log("base64>>>>",p)}let f=(0,$.getPort)("brush");f.postMessage({body:{type:V.MessageType.WorkExcise,message:{base64:p,historyResult:"",questionText:c,questionId:s,questionTextHtml:u,options:d,blankNum:n,questionType:i,index:r,iframeIndex:e.iframeIndex,llmType:l?"img":"",questionFrom:"workExcise",exciseUrl:window?.location?.href,chapterName:ed.value||"",courseName:ec.value||"",courseId:eu.value||"",ceYanName:ep.value||""}}}),(0,X.APMPlusSendEvent)("BRUSH_CX_WORK_SOLVE_REQUEST",{type:"brush_cx",query:JSON.stringify({questionText:c,questionId:s,options:d,questionType:i,iframeIndex:e.if
+
+=== WorkExcise @168604 ===
+te,examIndex:e.message?.result?.index}),(0,X.APMPlusSendEvent)("BRUSH_CX_WORK_SOLVE_RESPONSE",{type:"brush_cx",result:JSON.stringify(e.message?.result)},{index:e.message?.result?.index}),console.log("WorkExcise",e.message),ty.value[e.message.result.index]=1;let n=ty.value.filter(e=>1===e)?.length||0;if(console.log("\u7b54\u9898\u4e2d\u7ed3\u679c\u8f93\u51fa",e.message.result.index,JSON.stringify(e.message.result),ty.value),tb(r),n===tx.value){(0,X.APMPlusSendEvent)("BRUSH_CX_WORK_DO_DONE",{type:"brush_cx",allExciseDone:`${n}`,topicDoneArr:JSON.stringify(ty.value)},{total:tx.value}),console.log("\u7b54\u9898\u4e2d\u5168\u90e8\u5b8c\u6210",tx.value,ty.value);let r=e?.message?.result?.iframeInd
+
+=== fillBlank === (not found)
+
+=== Py_TItle === (not found)
+
+=== singleQ @164926 ===
+a=n?.contentDocument?.getElementById("frame_content");a?.contentDocument&&(0,z.hasFont)(a?.contentDocument);let o=a?.contentDocument?.getElementById("ZyBottom"),l=Array.from(o.getElementsByClassName("singleQuesId"));if(0===l.length)return console.warn("\u672a\u627e\u5230 singleQuesId \u5143\u7d20"),[];ep.value=a?.contentDocument?.querySelector(".ceyan_name h3")?.innerText||"",console.log("ceYanName.value",ep.value),tx.value=l.length;for(let r=W.value;r<l.length;r++){W.value=r;let n=0;if(!en.brushState.playing){en.brushState.playing=!1,(0,X.APMPlusSendEvent)("BRUSH_CX_EXCISE_PLAYING_STATUS",{type:"brush_cx",status:"pointer stop"},{});break}let a=Array.from(o.getElementsByClassName("singleQues
+
+=== singleQ @164998 ===
+&&(0,z.hasFont)(a?.contentDocument);let o=a?.contentDocument?.getElementById("ZyBottom"),l=Array.from(o.getElementsByClassName("singleQuesId"));if(0===l.length)return console.warn("\u672a\u627e\u5230 singleQuesId \u5143\u7d20"),[];ep.value=a?.contentDocument?.querySelector(".ceyan_name h3")?.innerText||"",console.log("ceYanName.value",ep.value),tx.value=l.length;for(let r=W.value;r<l.length;r++){W.value=r;let n=0;if(!en.brushState.playing){en.brushState.playing=!1,(0,X.APMPlusSendEvent)("BRUSH_CX_EXCISE_PLAYING_STATUS",{type:"brush_cx",status:"pointer stop"},{});break}let a=Array.from(o.getElementsByClassName("singleQuesId"))[r],l=a.querySelector("img"),i=(0,z.getAnswerType)(a),s=a.getAttrib
+
+=== multiQ === (not found)
+
+=== judgeQ === (not found)
+
+=== shortAnswer === (not found)
+
+=== losingWork === (not found)
+
+=== uEditor @4497761 ===
+Surface makeTubeOn makebot manipMoveContext manipMoveLimitsCtx manipOptions manipRotateContext manipRotateLimitsCtx manipScaleContext manipScaleLimitsCtx marker match max memory menu menuBarLayout menuEditor menuItem menuItemToShelf menuSet menuSetPref messageLine min minimizeApp mirrorJoint modelCurrentTimeCtx modelEditor modelPanel mouse movIn movOut move moveIKtoFK moveKeyCtx moveVertexAlongDirection multiProfileBirailSurface mute nParticle nameCommand nameField namespace namespaceInfo newPanelItems newton nodeCast nodeIconButton nodeOutliner nodePreset nodeType noise nonLinear normalConstraint normalize nurbsBoolean nurbsCopyUVSet nurbsCube nurbsEditUV nurbsPlane nurbsSelect nurbsSquare 
+
+=== edui === (not found)
+
+=== getEditor @4657993 ===
+r","getCustomSoundControllerCount","getDammage","getDebriefingText","getDescription","getDir","getDirVisual","getDiverState","getDLCAssetsUsage","getDLCAssetsUsageByName","getDLCs","getDLCUsageTime","getEditorCamera","getEditorMode","getEditorObjectScope","getElevationOffset","getEngineTargetRPMRTD","getEnv3DSoundController","getEnvSoundController","getEventHandlerInfo","getFatigue","getFieldManualStartPage","getForcedFlagTexture","getForcedSpeed","getFriend","getFSMVariable","getFuelCargo","getGraphValues","getGroupIcon","getGroupIconParams","getGroupIcons","getHideFrom","getHit","getHitIndex","getHitPointDamage","getItemCargo","getLighting","getLightingAt","getLoadedModsInfo","getMagazineC
+
+=== getEditor @4658011 ===
+ControllerCount","getDammage","getDebriefingText","getDescription","getDir","getDirVisual","getDiverState","getDLCAssetsUsage","getDLCAssetsUsageByName","getDLCs","getDLCUsageTime","getEditorCamera","getEditorMode","getEditorObjectScope","getElevationOffset","getEngineTargetRPMRTD","getEnv3DSoundController","getEnvSoundController","getEventHandlerInfo","getFatigue","getFieldManualStartPage","getForcedFlagTexture","getForcedSpeed","getFriend","getFSMVariable","getFuelCargo","getGraphValues","getGroupIcon","getGroupIconParams","getGroupIcons","getHideFrom","getHit","getHitIndex","getHitPointDamage","getItemCargo","getLighting","getLightingAt","getLoadedModsInfo","getMagazineCargo","getMarkerCo
